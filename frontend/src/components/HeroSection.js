@@ -3,6 +3,10 @@ import { ChevronDown, Shield, Clock, BadgeCheck } from 'lucide-react';
 
 const AFFILIATE_LINK = "https://mwebaxo.com/11946/25459/7/BIJAYAKUMARBARIK";
 
+// Product images
+const PRODUCT_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/d0v07xvr_s15prd.png";
+const ROMAN_MODERN_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/pt406os2_sec10.png";
+
 export const HeroSection = () => {
   const scrollToOffer = () => {
     document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' });
@@ -10,13 +14,8 @@ export const HeroSection = () => {
 
   return (
     <section className="relative min-h-screen flex items-center noise-bg overflow-hidden">
-      {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ 
-          backgroundImage: `url('https://images.unsplash.com/photo-1669323149885-6bda5714e85b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxmaXQlMjBtYW4lMjA1MHMlMjBjb25maWRlbnQlMjBneW0lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzM0NzY3NDl8MA&ixlib=rb-4.1.0&q=85')` 
-        }}
-      />
+      {/* Background with dark overlay */}
+      <div className="absolute inset-0 bg-[#050505]" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#050505] via-[#050505]/95 to-[#050505]/70" />
       
       {/* Radial glow */}
@@ -108,6 +107,20 @@ export const HeroSection = () => {
             </button>
           </motion.div>
         </div>
+
+        {/* Product Image - Right Side */}
+        <motion.div
+          initial={{ opacity: 0, x: 50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="hidden lg:block absolute right-8 xl:right-20 top-1/2 -translate-y-1/2"
+        >
+          <img 
+            src={PRODUCT_IMAGE} 
+            alt="AlphaFuel Pro Bottles" 
+            className="w-[400px] xl:w-[500px] h-auto drop-shadow-2xl animate-float"
+          />
+        </motion.div>
       </div>
 
       {/* Scroll Indicator */}

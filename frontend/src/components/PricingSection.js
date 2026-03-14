@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { Check, Shield, Truck, Clock, Star } from 'lucide-react';
 
 const AFFILIATE_LINK = "https://mwebaxo.com/11946/25459/7/BIJAYAKUMARBARIK";
+const PRODUCT_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/d0v07xvr_s15prd.png";
 
 export const PricingSection = () => {
   const packages = [
@@ -79,6 +80,22 @@ export const PricingSection = () => {
             <span className="text-white">Secure Your</span>{' '}
             <span className="text-gold-gradient">Supply Now</span>
           </h2>
+          
+          {/* Product Image */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="my-8"
+          >
+            <img 
+              src={PRODUCT_IMAGE} 
+              alt="AlphaFuel Pro Product Bottles" 
+              className="w-full max-w-lg mx-auto"
+            />
+          </motion.div>
+          
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             For less than most men spend on a single month of prescription ED drugs, you can finally repair your natural hydraulic flow pathway.
           </p>

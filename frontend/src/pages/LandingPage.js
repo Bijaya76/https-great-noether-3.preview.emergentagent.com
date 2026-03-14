@@ -2,6 +2,7 @@ import { HeroSection } from '../components/HeroSection';
 import { ProblemAwareness } from '../components/ProblemAwareness';
 import { SalesStory } from '../components/SalesStory';
 import { DestructionMethods } from '../components/DestructionMethods';
+import { ProductShowcase } from '../components/ProductShowcase';
 import { IngredientsGrid } from '../components/IngredientsGrid';
 import { TransformationStory } from '../components/TransformationStory';
 import { TestimonialCarousel } from '../components/TestimonialCarousel';
@@ -20,6 +21,7 @@ export const LandingPage = () => {
       <ProblemAwareness />
       <SalesStory />
       <DestructionMethods />
+      <ProductShowcase />
       <IngredientsGrid />
       <TransformationStory />
       <TestimonialCarousel />

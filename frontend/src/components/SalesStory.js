@@ -1,5 +1,9 @@
 import { motion } from 'framer-motion';
 
+// Product images
+const ROMAN_MODERN_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/pt406os2_sec10.png";
+const BLOOD_FLOW_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/se5hatc1_s13img2.png";
+
 export const SalesStory = () => {
   return (
     <section className="py-20 md:py-32 bg-[#050505] noise-bg">
@@ -35,6 +39,15 @@ export const SalesStory = () => {
             <h2 className="font-heading text-3xl md:text-4xl font-bold uppercase tracking-tight text-white mb-8">
               The Roman Discovery That <span className="text-gold-gradient">Changes Everything</span>
             </h2>
+
+            {/* Roman vs Modern Man Image */}
+            <div className="my-8 flex justify-center">
+              <img 
+                src={ROMAN_MODERN_IMAGE} 
+                alt="Ancient Roman warrior vs modern man" 
+                className="w-full max-w-2xl rounded-sm border border-[#27272A]"
+              />
+            </div>
             
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
               I've studied thousands of ancient remains over the years, but nothing prepared me for what I found in the ruins of ancient Rome.
@@ -166,6 +179,15 @@ export const SalesStory = () => {
               <p className="text-white text-lg">
                 <span className="font-semibold">The Answer:</span> Recent archaeological studies show that ancient populations had completely different cardiovascular and hormonal profiles than what we see today. These weren't men struggling with the metabolic dysfunction we consider "normal."
               </p>
+            </div>
+
+            {/* Blood Flow Diagram */}
+            <div className="my-8 flex justify-center bg-[#121212] p-6 border border-[#27272A]">
+              <img 
+                src={BLOOD_FLOW_IMAGE} 
+                alt="Blood flow hydraulic system diagram" 
+                className="w-full max-w-md"
+              />
             </div>
 
             <p className="text-gray-300 text-lg leading-relaxed">

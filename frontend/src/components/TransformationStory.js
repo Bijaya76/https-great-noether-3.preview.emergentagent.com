@@ -1,6 +1,10 @@
 import { motion } from 'framer-motion';
 import { Sparkles, Heart, Zap } from 'lucide-react';
 
+// Product images
+const COUPLE_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/h713xyre_s18bximg3.png";
+const ROMAN_MODERN_IMAGE = "https://customer-assets.emergentagent.com/job_great-noether-3/artifacts/pt406os2_sec10.png";
+
 export const TransformationStory = () => {
   return (
     <section className="py-20 md:py-32 bg-[#0A0A0A] noise-bg relative">
@@ -101,6 +105,15 @@ export const TransformationStory = () => {
               <p className="text-[#D4AF37] text-center mt-4 font-semibold">
                 — Lisa, My Wife
               </p>
+            </div>
+
+            {/* Happy Couple Image */}
+            <div className="mt-10 flex justify-center">
+              <img 
+                src={COUPLE_IMAGE} 
+                alt="Happy intimate couple" 
+                className="w-full max-w-md rounded-sm border border-[#27272A] opacity-90"
+              />
             </div>
           </motion.div>
         </div>
