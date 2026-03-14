@@ -22,7 +22,7 @@ export const HeroSection = () => {
       <div className="absolute top-1/2 right-1/4 w-[600px] h-[600px] bg-[#1E3A8A] rounded-full opacity-10 blur-[100px]" />
 
       <div className="relative z-10 container mx-auto px-4 py-20 md:py-32">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl mx-auto text-center lg:text-left lg:mx-0">
           {/* Breaking News Badge */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -41,7 +41,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-tighter leading-none mb-6"
+            className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-wide leading-tight mb-8"
           >
             <span className="text-[#F59E0B]">Why Ancient Roman</span>
             <br />
@@ -56,7 +56,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-lg md:text-xl text-gray-300 leading-relaxed mb-8 max-w-2xl"
+            className="text-lg md:text-xl text-gray-300 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0"
           >
             ...And How You Can <span className="text-[#F59E0B] font-semibold">Repair Your Natural Hydraulic Power</span> In 60 Days
           </motion.p>
@@ -66,7 +66,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-wrap gap-4 mb-10"
+            className="flex flex-wrap justify-center lg:justify-start gap-4 mb-10"
           >
             <div className="flex items-center gap-2 text-gray-400 text-sm">
               <Shield className="w-4 h-4 text-[#D4AF37]" />
@@ -87,7 +87,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="flex flex-col sm:flex-row gap-4"
+            className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4"
           >
             <a
               href={AFFILIATE_LINK}
