@@ -1,0 +1,37 @@
+import { HeroSection } from '../components/HeroSection';
+import { ProblemAwareness } from '../components/ProblemAwareness';
+import { SalesStory } from '../components/SalesStory';
+import { DestructionMethods } from '../components/DestructionMethods';
+import { IngredientsGrid } from '../components/IngredientsGrid';
+import { TransformationStory } from '../components/TransformationStory';
+import { TestimonialCarousel } from '../components/TestimonialCarousel';
+import { PricingSection } from '../components/PricingSection';
+import { GuaranteeSection } from '../components/GuaranteeSection';
+import { FAQAccordion } from '../components/FAQAccordion';
+import { UrgencySection } from '../components/UrgencySection';
+import { ScientificReferences } from '../components/ScientificReferences';
+import { StickyCTA } from '../components/StickyCTA';
+import { Footer } from '../components/Footer';
+
+export const LandingPage = () => {
+  return (
+    <main className="min-h-screen bg-[#050505]" data-testid="landing-page">
+      <HeroSection />
+      <ProblemAwareness />
+      <SalesStory />
+      <DestructionMethods />
+      <IngredientsGrid />
+      <TransformationStory />
+      <TestimonialCarousel />
+      <PricingSection />
+      <GuaranteeSection />
+      <FAQAccordion />
+      <UrgencySection />
+      <ScientificReferences />
+      <Footer />
+      <StickyCTA />
+    </main>
+  );
+};
+
+export default LandingPage;
