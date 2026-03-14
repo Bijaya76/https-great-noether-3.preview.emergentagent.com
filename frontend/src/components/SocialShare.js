@@ -79,19 +79,7 @@ export const SocialShare = () => {
             ))}
           </div>
 
-          {/* Copy Link Button */}
-          <button
-            onClick={copyToClipboard}
-            className="inline-flex items-center gap-2 px-6 py-3 bg-[#D4AF37]/10 border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-black transition-all duration-300"
-            data-testid="copy-link-btn"
-          >
-            <Link className="w-4 h-4" />
-            <span className="font-semibold">{copied ? 'Link Copied!' : 'Copy Affiliate Link'}</span>
-          </button>
-
-          <p className="text-gray-500 text-xs mt-4">
-            Share link: <span className="text-[#D4AF37]">{AFFILIATE_LINK}</span>
-          </p>
+          {/* Social share buttons only */}
         </motion.div>
       </div>
     </section>
