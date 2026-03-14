@@ -43,9 +43,9 @@ export const HeroSection = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black uppercase tracking-tighter leading-none mb-6"
           >
-            <span className="text-white">Why Ancient Roman</span>
+            <span className="text-[#F59E0B]">Why Ancient Roman</span>
             <br />
-            <span className="text-white">Soldiers Had</span>{' '}
+            <span className="text-[#F59E0B]">Soldiers Had</span>{' '}
             <span className="text-gold-gradient">Legendary</span>
             <br />
             <span className="text-gold-gradient">Sexual Prowess</span>
